@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   kraken:
-    uses: LucasRambert4/kraken/.github/workflows/kraken.yml@74d6768e34b05b24e7f03da984798fa6f07c3da3
+    uses: LucasRambert4/kraken/.github/workflows/kraken.yml@45997a302de252acdf1eb6f64d224c636ea244b2
     secrets:
       KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
 
